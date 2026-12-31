@@ -8,8 +8,3 @@
 
 This diagram illustrates the execution flow of the database query agent, including schema extraction, query generation, execution routing, retry handling, and response formatting.</p>
 </div>
-🚧🚧🚧🚧🚧🚧🚧🚧🚧🚧🚧🚧🚧🚧
-
-# 🏗️Under Development
-
-🚧🚧🚧🚧🚧🚧🚧🚧🚧🚧🚧🚧🚧🚧
